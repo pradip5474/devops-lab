@@ -1,0 +1,11 @@
+# Use the official nginx image from the lightweight Alpine Linux distribution
+FROM nginx:alpine
+
+# Copy all HTML, CSS, JS files from the current directory to nginx's public directory
+COPY . /usr/share/nginx/html
+
+# Expose port 80 to allow access to the web server
+EXPOSE 8080
+
+# Start nginx server
+CMD ["nginx", "-g", "daemon off;"]
