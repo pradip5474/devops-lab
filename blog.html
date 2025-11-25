@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Blog Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Inline basic styles for demonstration if style.css not present */
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0; 
+        padding: 0;
+        background: #f4f4f4;
+        color: #333;
+      }
+      header {
+        background: #35424a;
+        color: #ffffff;
+        padding: 20px 0;
+        text-align: center;
+      }
+      header h1 {
+        margin: 0;
+      }
+      main {
+        max-width: 900px;
+        margin: 20px auto;
+        padding: 0 20px;
+      }
+      article {
+        background: #fff;
+        margin-bottom: 20px;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      }
+      article h2 {
+        margin-top: 0;
+      }
+      article .meta {
+        color: #777;
+        font-size: 0.9em;
+        margin-bottom: 10px;
+      }
+      article p {
+        margin-bottom: 0;
+      }
+      footer {
+        background: #35424a;
+        color: #ffffff;
+        text-align: center;
+        padding: 10px 0;
+        margin-top: 40px;
+      }
+      @media (max-width: 600px) {
+        main {
+          margin: 10px;
+          padding: 0 10px;
+        }
+      }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Blog</h1>
+        <p>Insights, stories, and updates</p>
+    </header>
+
+    <main>
+        <article>
+            <h2>Welcome to My Blog</h2>
+            <div class="meta">Posted on April 27, 2024 by Admin</div>
+            <p>This is the first post on my simple blog page. Here, I will share interesting topics and updates regularly. Stay tuned for more content!</p>
+        </article>
+
+        <article>
+            <h2>Exploring Web Development</h2>
+            <div class="meta">Posted on April 26, 2024 by Admin</div>
+            <p>Web development is an exciting field that combines creativity and technology. In this post, we dive into the basics of HTML, CSS, and JavaScript that power websites around the world.</p>
+        </article>
+
+        <article>
+            <h2>Why Blogging Matters</h2>
+            <div class="meta">Posted on April 25, 2024 by Admin</div>
+            <p>Blogging is a powerful tool for sharing knowledge, building connections, and developing your personal or professional brand. Learn why starting a blog could be beneficial for you.</p>
+        </article>
+    </main>
+
+    <footer>
+        &copy; 2024 My Blog - All Rights Reserved.
+    </footer>
+</body>
+</html>

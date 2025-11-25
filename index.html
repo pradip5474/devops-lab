@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-ff58">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>welcome to blog</h1>
+    </header>
+    <main>
+        <section class="Blog Section">
+            <h2>Book Your Stay</h2>
+            <form id="blogForm" action="blogForm.html" method="GET">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="blog">Check-in Date:</label>
+                <input type="date" id="blog" name="blog" required>
+                
+                <label for="reviews">Check-out Date:</label>
+                <input type="date" id="reviews" name="reviews" required>
+                
+                <label for="blogType">Room Type:</label>
+                <select id="BlogType" name="BlogType">
+                    <option value="Good">Standard</option>
+                    <option value="Average">Deluxe</option>
+                    <option value="Poor">Suite</option>
+                </select>
+                
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Blog Website</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
